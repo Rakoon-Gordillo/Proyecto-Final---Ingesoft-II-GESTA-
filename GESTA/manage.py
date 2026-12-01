@@ -9,8 +9,8 @@ def main():
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'GESTA.settings')
 
     #CAMBIO DE PUERTO POR DEFECTO
-    from django.core.management.commands.runserver import Command as runserver
-    runserver.default_port = "9050"
+    # from django.core.management.commands.runserver import Command as runserver
+    # runserver.default_port = "9050"
 
     try:
         from django.core.management import execute_from_command_line
