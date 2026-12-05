@@ -57,7 +57,7 @@ export default function RoleSelection() {
             </div>
             <h1 style={{ fontSize: 32, fontWeight: 700, margin: "0 0 8px" }}>GESTA</h1>
             <p style={{ fontSize: 17, opacity: 0.75, margin: 0 }}>
-              Sistema de Gestión y Alertas Estudiantiles — Colegio Fontibón IBEP
+              GESTA
             </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
@@ -118,7 +118,7 @@ export default function RoleSelection() {
           </div>
 
           <p style={{ fontSize: 11, color: C.gray400, textAlign: "center", marginTop: 24, marginBottom: 0 }}>
-            Colegio Integrado de Fontibón IBEP · Jornada mañana
+            GESTA
           </p>
         </div>
       </div>

@@ -118,7 +118,7 @@ export default function Login() {
               <IcoBookWhite />
             </div>
             <h1 style={{ fontSize: 32, fontWeight: 700, margin: "0 0 8px" }}>GESTA</h1>
-            <p style={{ fontSize: 17, opacity: 0.75, margin: 0 }}>Sistema de Gestión y Alertas Estudiantiles — Colegio Fontibón IBEP</p>
+            <p style={{ fontSize: 17, opacity: 0.75, margin: 0 }}>Gesta IBEP</p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
             {features.map((item, i) => (

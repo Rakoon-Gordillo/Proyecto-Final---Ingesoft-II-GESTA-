@@ -24,7 +24,7 @@ from django.contrib import admin
 from django.urls import path
 
 urlpatterns = [
-    path('api/', include('polls.urls')),
     path('admin/', admin.site.urls),
+    path('api/', include('polls.urls')),
     re_path(r'^(?!api/|admin/|assets/).*$', TemplateView.as_view(template_name='index.html')),
 ]

@@ -534,7 +534,7 @@ export default function DashboardEstudiante() {
             <div>
               <p style={{ margin: 0, fontSize: 16, fontWeight: 700, color: C.gray900 }}>Hola, {estudiante?.nombre ?? "Sin nombre"}</p>
               <p style={{ margin: "2px 0 0", fontSize: 12, color: C.gray500 }}>
-                {estudiante ? `Grado ${estudiante.grado} · Jornada ${estudiante.jornada} · Colegio Integrado de Fontibón IBEP` : ""}
+                {estudiante ? `Grado ${estudiante.grado} · Jornada ${estudiante.jornada} · GESTA` : ""}
               </p>
             </div>
           )}

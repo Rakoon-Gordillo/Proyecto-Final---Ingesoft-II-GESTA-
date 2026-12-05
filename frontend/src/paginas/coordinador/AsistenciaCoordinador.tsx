@@ -104,7 +104,7 @@ export default function AsistenciaCoordinador() {
           ) : (
             <div>
               <p style={{ margin:0, fontSize:17, fontWeight:700, color:C.gray900 }}>Asistencia — Todos los grados</p>
-              <p style={{ margin:"2px 0 0", fontSize:13, color:C.gray500 }}>Colegio Integrado de Fontibón IBEP · Jornada mañana · Hoy</p>
+              <p style={{ margin:"2px 0 0", fontSize:13, color:C.gray500 }}>GESTA</p>
             </div>
           )}
           <div style={{ display:"flex", alignItems:"center", gap:12 }}>

@@ -769,7 +769,7 @@ export default function Mensajes() {
           ) : (
             <div>
               <p style={{ margin:0, fontSize:16, fontWeight:700, color:C.gray900 }}>Mensajes y notificaciones</p>
-              <p style={{ margin:"2px 0 0", fontSize:12, color:C.gray500 }}>Colegio Integrado de Fontibón IBEP · Periodo 2 · 2025</p>
+              <p style={{ margin:"2px 0 0", fontSize:12, color:C.gray500 }}>Gesta</p>
             </div>
           )}
 

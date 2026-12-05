@@ -85,7 +85,7 @@ function PerfilEstudiante({
             <Avatar nombre={est.nombre} size={isMobile?44:52} />
             <div>
               <p style={{ margin:0, fontSize:isMobile?15:18, fontWeight:700, color:C.gray900 }}>{est.nombre}</p>
-              <p style={{ margin:"2px 0 0", fontSize:12, color:C.gray500 }}>Grado {est.grado} · Jornada Manana · Colegio Fontibon IBEP</p>
+              <p style={{ margin:"2px 0 0", fontSize:12, color:C.gray500 }}>Grado {est.grado}GESTA</p>
               <div style={{ display:"flex", alignItems:"center", gap:8, marginTop:6 }}>
                 <Semaforo nivel={est.riesgo} />
                 {condicion?.esRepitente       && <span style={{ fontSize:10, fontWeight:600, background:C.amberLight, color:C.amber, padding:"2px 7px", borderRadius:8 }}>Repitente</span>}
@@ -589,7 +589,7 @@ export default function EstudiantesCoordinador() {
           ) : (
             <div>
               <p style={{ margin:0, fontSize:16, fontWeight:700, color:C.gray900 }}>Estudiantes</p>
-              <p style={{ margin:"2px 0 0", fontSize:12, color:C.gray500 }}>Colegio Integrado de Fontibon IBEP · Todos los grados · Periodo 2</p>
+              <p style={{ margin:"2px 0 0", fontSize:12, color:C.gray500 }}>GESTA</p>
             </div>
           )}
 		  {noLeidos>0 && (

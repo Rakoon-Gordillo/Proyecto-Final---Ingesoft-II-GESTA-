@@ -449,7 +449,7 @@ export default function ObservadorCoordinador() {
           ) : (
             <div>
               <p style={{ margin: 0, fontSize: 16, fontWeight: 700, color: C.gray900 }}>Observador estudiantil</p>
-              <p style={{ margin: "2px 0 0", fontSize: 12, color: C.gray500 }}>Colegio Integrado de Fontibón IBEP · Jornada mañana · Periodo 2</p>
+              <p style={{ margin: "2px 0 0", fontSize: 12, color: C.gray500 }}>GESTA</p>
             </div>
           )}
           {!isMobile && (
